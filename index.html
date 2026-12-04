@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>offline-encrypted-vault — An Instagram creator sold a &quot;free, offline…</title>
+<meta name="description" content="An Instagram creator sold a &quot;free, offline, no-cloud encrypted vault&quot; to subscribers only — here&#x27;s the same thing, actually open, with the one bug that would…">
+<link rel="canonical" href="https://warboy176.github.io/offline-encrypted-vault/">
+<meta name="robots" content="index, follow">
+<meta name="author" content="warboy176">
+<meta name="keywords" content="aes-256-gcm, encryption, file-encryption, offline, pbkdf2, privacy, python, sqlite">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="warboy176 projects">
+<meta property="og:title" content="offline-encrypted-vault — An Instagram creator sold a &quot;free, offline…">
+<meta property="og:description" content="An Instagram creator sold a &quot;free, offline, no-cloud encrypted vault&quot; to subscribers only — here&#x27;s the same thing, actually open, with the one bug that would…">
+<meta property="og:url" content="https://warboy176.github.io/offline-encrypted-vault/">
+<meta property="og:image" content="https://warboy176.github.io/offline-encrypted-vault/cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="offline-encrypted-vault — An Instagram creator sold a &quot;free, offline…">
+<meta name="twitter:description" content="An Instagram creator sold a &quot;free, offline, no-cloud encrypted vault&quot; to subscribers only — here&#x27;s the same thing, actually open, with the one bug that would…">
+<meta name="twitter:image" content="https://warboy176.github.io/offline-encrypted-vault/cover.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "offline-encrypted-vault", "description": "An Instagram creator sold a \"free, offline, no-cloud encrypted vault\" to subscribers only — here's the same thing, actually open, with the one bug that would…", "url": "https://warboy176.github.io/offline-encrypted-vault/", "codeRepository": "https://github.com/warboy176/offline-encrypted-vault", "author": {"@type": "Person", "name": "warboy176", "url": "https://github.com/warboy176"}, "keywords": "aes-256-gcm, encryption, file-encryption, offline, pbkdf2, privacy, python, sqlite", "image": "https://warboy176.github.io/offline-encrypted-vault/cover.png"}</script>
+<style>:root{--bg:#fbfbfa;--fg:#1d2125;--muted:#5b636b;--line:#e3e5e8;--card:#ffffff;--accent:#1f6f5c;--code:#f2f3f4}
+@media (prefers-color-scheme: dark){:root{--bg:#121416;--fg:#e6e8ea;--muted:#a2a9b0;--line:#2a2f34;--card:#1a1d20;--accent:#6fd3b8;--code:#1e2226}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--accent)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.top nav{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.top nav a{text-decoration:none}
+.top nav span{color:var(--muted);font-weight:500}
+main{max-width:860px;margin:0 auto;padding:28px 16px 48px}
+.hero h1{font-size:clamp(1.7rem,4vw,2.4rem);line-height:1.2;margin:0 0 10px}
+.lede{font-size:1.12rem;color:var(--muted);margin:0 0 18px}
+.btn{display:inline-block;padding:8px 14px;border:1px solid var(--line);border-radius:8px;background:var(--card);text-decoration:none;font-weight:600;margin:0 8px 8px 0}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.readme{margin-top:26px;border-top:1px solid var(--line);padding-top:8px;overflow-wrap:anywhere}
+.readme img{max-width:100%;height:auto}
+.readme h2{margin-top:2em;padding-bottom:.25em;border-bottom:1px solid var(--line)}
+.readme pre{background:var(--code);padding:12px 14px;border-radius:8px;overflow-x:auto;line-height:1.45}
+.readme code{background:var(--code);padding:.1em .35em;border-radius:4px;font-size:.9em}.readme pre code{padding:0;background:none}
+.readme table{border-collapse:collapse;display:block;overflow-x:auto;max-width:100%}
+.readme th,.readme td{border:1px solid var(--line);padding:6px 10px;text-align:left}
+.readme blockquote{margin:0;padding:0 14px;border-left:4px solid var(--line);color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:18px 16px;text-align:center;color:var(--muted);font-size:.92rem}
+footer a{margin:0 6px}</style>
+</head>
+<body>
+<header class="top"><nav><a href="https://warboy176.github.io/">warboy176</a> <span>/ offline-encrypted-vault</span></nav><a class="btn" href="https://github.com/warboy176/offline-encrypted-vault">GitHub</a></header>
+<main>
+<section class="hero">
+<h1>offline-encrypted-vault</h1>
+<p class="lede">Paywalled &#x27;free&#x27; encryption app? Rebuilt it. Actually free.</p>
+<p><a class="btn primary" href="https://github.com/warboy176/offline-encrypted-vault">View the source on GitHub</a><a class="btn" href="https://warboy176.github.io/">All warboy176 projects</a></p>
+</section>
+<article class="readme">
+<p><img src="cover.png" alt="offline-encrypted-vault" width="100%"></p>
+
+<p><strong>An Instagram creator sold a "free, offline, no-cloud encrypted vault" to subscribers only — here's the same thing, actually open, with the one bug that would have silently locked people out of their own files fixed.</strong></p>
+<p>The post (mobile_hacker0) pitched a "Smart Vault" app: encrypts your files and photos, hides them from others, no internet, no account, no cloud, no AI, no ads — gated behind a follower paywall. The idea is sound and doesn't need a gate. This is a small CLI (plus an optional desktop window) that does exactly that: AES-256-GCM encryption, a passphrase you choose, and a SQLite file that sits on your disk and nowhere else.</p>
+<h2>What it does</h2>
+<ul>
+<li>Encrypts files into a single local SQLite database using AES-256-GCM, keyed by a passphrase you choose (PBKDF2-HMAC-SHA256, 200,000 iterations).</li>
+<li>Encrypts the <strong>file names too</strong>, not just the contents — opening the database file directly shows nobody anything.</li>
+<li>Detects tampering: any bit flipped in the stored ciphertext makes decryption fail loudly instead of returning silently corrupted data.</li>
+<li>Persists the salt it derives your key from, so the same passphrase keeps working after you close and reopen the vault.</li>
+<li>Runs fully offline. No account, no email, no cloud sync, no telemetry, no AI calls, no ads.</li>
+</ul>
+<h2>Run it</h2>
+<pre><code>pip install -r requirements.txt
+
+export VAULT_PASSPHRASE=&quot;pick something long&quot;
+python3 main.py add ~/Documents/secret.pdf
+python3 main.py list
+python3 main.py extract secret.pdf ~/Desktop/secret.pdf
+python3 main.py remove secret.pdf
+</code></pre>
+<p>Optional desktop window (needs <code>tkinter</code>, which ships with most desktop Python installs but not every sandboxed one):</p>
+<pre><code>python3 main.py gui
+</code></pre>
+<p>Run the proof it works:</p>
+<pre><code>python3 selftest.py
+</code></pre>
+<h2>What it is not</h2>
+<ul>
+<li>Not a mobile app. This is a desktop CLI with an optional Tk window, not an iOS/Android build.</li>
+<li>Not a vault for protecting against someone with root/admin on your machine while it's unlocked — the passphrase derives a key held in process memory while running.</li>
+<li>Not audited cryptography research. It uses a standard, well-reviewed library (<code>cryptography</code>/OpenSSL) correctly, but it hasn't had a third-party security audit.</li>
+<li>Not a backup tool. There's no redundancy, sync, or recovery if you forget your passphrase — there is no "forgot password" link, by design.</li>
+</ul>
+<h2>The honest limits</h2>
+<ul>
+<li>Lose the passphrase, lose the files. There is no recovery mechanism, because a recovery mechanism would be a backdoor.</li>
+<li>The vault file itself is not hidden or disguised — it's a visibly-named SQLite file. Anyone can see <em>a</em> vault exists; they just can't read what's in it without the passphrase.</li>
+<li>PBKDF2 at 200,000 iterations is solid, not exotic. It won't stop a well-funded attacker with your vault file and unlimited time; it will stop casual snooping, a stolen laptop, or a synced-folder leak.</li>
+<li>The GUI is untested on this machine because this sandbox has no <code>tkinter</code> installed — the CLI is what <code>selftest.py</code> actually exercises end to end.</li>
+</ul>
+<h2>How it fits together</h2>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>vault.py</code></td>
+<td>Core <code>Vault</code> class: AES-256-GCM encryption, PBKDF2 key derivation, persisted salt, encrypted names, tamper detection.</td>
+</tr>
+<tr>
+<td><code>utils.py</code></td>
+<td>Salt generation and key derivation helpers.</td>
+</tr>
+<tr>
+<td><code>main.py</code></td>
+<td>Command-line entry point: <code>add</code>, <code>list</code>, <code>extract</code>, <code>remove</code>, <code>gui</code>.</td>
+</tr>
+<tr>
+<td><code>ui.py</code></td>
+<td>Optional Tk desktop window over the same <code>Vault</code> class.</td>
+</tr>
+<tr>
+<td><code>selftest.py</code></td>
+<td>End-to-end proof: round-trips files, confirms nothing plaintext hits disk, confirms passphrase persistence, rejects wrong passphrases and tampered ciphertext, drives the real CLI.</td>
+</tr>
+<tr>
+<td><code>requirements.txt</code></td>
+<td>The one dependency: <code>cryptography</code>.</td>
+</tr>
+</tbody>
+</table>
+<p>Built by Warboy. Free, and it stays free.</p>
+</article>
+</main>
+<footer><a href="https://github.com/warboy176/offline-encrypted-vault">warboy176/offline-encrypted-vault on GitHub</a>&middot;<a href="https://warboy176.github.io/">All projects</a>&middot;<a href="https://github.com/warboy176">GitHub profile</a></footer>
+</body>
+</html>
